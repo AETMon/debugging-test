@@ -4,6 +4,9 @@ void setup() {
     Serial.begin(115200);
     Serial.println("Hello world!");
     Serial.println("Bye world!");
+    Serial.println("Goodbye World!");
+    Serial.println("Last bye World!");
+    Serial.println("Last goodbye World!");
 }
 
 void loop() {
